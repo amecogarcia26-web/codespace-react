@@ -1,0 +1,2 @@
+me gustaría crear un componente react similar a un select que cogiera las options de una array pasado con props, podíamos probar con géneros cinematográficos , y que filtrara de las options a la vez que escribes.
+al hacer enter buscaría mostrando el género indicado en un display
